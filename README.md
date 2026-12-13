@@ -56,3 +56,9 @@ Crée `.orchestrator/local.json` (non commité) et ajoute `.orchestrator/` au `.
 ## Ajouter un harnais
 
 Copier un `adapters/<nom>/SKILL.md`, garder le même texte de contrat, changer uniquement le mécanisme de chargement. Aucun modèle ne doit être nommé dans le contrat.
+
+## Publication et activation
+
+Dépôt public : https://github.com/atostivint/orchestration-roles
+
+L'activation est **manuelle** : c'est l'utilisateur qui lance le rôle bureau et le rôle orchestrateur. Aucun démarrage automatique. Dans OpenCode, sélectionner l'agent voulu (`/agent`) ; les deux rôles sont définis dans `agents.bureau` et `agents.orchestrator` (ce dernier en `mode: all` pour pouvoir être lancé comme enfant). Sur un projet, la présence de `.orchestrator/local.json` avec `enabled: true` autorise les skills à agir.
