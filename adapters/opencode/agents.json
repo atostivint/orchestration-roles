@@ -1,0 +1,13 @@
+{
+  "default_agent": "bureau",
+  "agents": {
+    "bureau": {
+      "description": "Front-desk: turns intent into atomic Kanzo tickets. Never codes, commits or merges.",
+      "mode": "primary"
+    },
+    "orchestrator": {
+      "description": "Consumes Kanzo tickets, delegates, verifies, absorbs noise.",
+      "mode": "all"
+    }
+  }
+}
